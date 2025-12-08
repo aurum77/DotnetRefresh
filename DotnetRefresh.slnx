@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Day01/">
+    <Project Path="Day01/Day01.Pipeline/Day01.Pipeline.csproj" />
+  </Folder>
+</Solution>
